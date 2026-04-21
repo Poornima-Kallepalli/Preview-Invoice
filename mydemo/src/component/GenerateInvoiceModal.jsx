@@ -73,7 +73,7 @@ const GenerateInvoiceModal = ({
               {mockTemplates.map(template => (
                 <div
                   key={template.id}
-                  className={	emplate-card }
+                  className='template-card'
                   onClick={() => onTemplateSelect(template.id)}
                 >
                   <div className='template-icon'>??</div>
